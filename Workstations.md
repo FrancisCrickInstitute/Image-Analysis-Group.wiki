@@ -1,24 +1,34 @@
 # Image Analysis Workstations
 **IM 1 ( SW303)**
+
 Windows 10 workstation
-Software Installed:
+
+_Software Installed:_
+
 FIJI,  Imaris (Node-Locked License), Prism, MATLAB, Micro-Manager, Zen Black, Zen Blue
+
 Book [IM1](https://ppms.eu/crick/planning/?pf=5&item=166)
+
 Cost: £ 2.25/h
 
 ***
 
 **IM 2 (SW311)**
+
 Windows 10 workstation
-Software Installed:
+
+_Software Installed:_
+
 FIJI,  Imaris (Node-Locked License), Prism, MATLAB, LAS X FLIM, SimFCS4
-Note: Neurolucida moved to CAMP computer
+
 Book [IM 2](https://ppms.eu/crick/planning/?item=116)
+
 Cost: £ 2.25/h
 
 ***
 
 **IM 3 (SE402)**
+
 Windows 10 workstation
 
 Software Installed:
