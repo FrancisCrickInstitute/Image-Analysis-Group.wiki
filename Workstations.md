@@ -43,7 +43,7 @@ Huygens, Imaris (Floating License), Neurolucida
 Cost: £ 10.09/h  
 
 ***
-**VM IM (Remote)**
+**VM IM (Remote)**  
 Windows 10 virtual machine for fastest access to NEMO, with GPU  
 __Software Installed:__  
 Imaris, CellProfiler  
