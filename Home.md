@@ -8,8 +8,7 @@ We're a small team within the CALM, composed of two full time image analysts (Da
 
 
 **Image Analysis Resources:**
-* CALM Image Analysis Workstations
-* NEMO Pre-installed software
-* Our Supported Software
-* Courses
+* [CALM Image Analysis Workstations](https://github.com/FrancisCrickInstitute/CALM/wiki/Workstations)
+* [Our Supported Software](https://github.com/FrancisCrickInstitute/CALM/wiki/Supported-Software)
+* [Courses](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses
 * Planning a Project with CALM Image Analysis.
