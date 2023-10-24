@@ -20,3 +20,5 @@ Please click on a software to get a more detailed description
 * Java -- Dave
 * Matlab -- Dave, Todd
 * Fiji Scripting Language -- Dave, Todd
+* C - Greg Mashanov
+* Fortran - Greg Mashanov
