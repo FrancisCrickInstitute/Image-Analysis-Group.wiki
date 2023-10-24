@@ -10,5 +10,6 @@ We're a small team within the CALM, composed of two full time image analysts (Da
 **Image Analysis Resources:**
 * [CALM Image Analysis Workstations](https://github.com/FrancisCrickInstitute/CALM/wiki/Workstations)
 * [Our Supported Software](https://github.com/FrancisCrickInstitute/CALM/wiki/Supported-Software)
+* [CALM Image Analysis Workstations](https://github.com/FrancisCrickInstitute/CALM/wiki/Workstations)
 * [Courses](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses)
 * [Planning a Project with CALM Image Analysis.](https://github.com/FrancisCrickInstitute/CALM/wiki/CALM-Projects)
