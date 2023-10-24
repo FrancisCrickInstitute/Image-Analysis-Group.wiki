@@ -36,11 +36,18 @@ Cost: £ 2.25/h
 ***
 
 **CAMP PC (Remote)**  
-Windows 10 remote workstation for fast access to CAMP.  
+Windows 10 remote workstation for fast access to NEMO.  
 _Software Installed:_  
 Huygens, Imaris (Floating License), Neurolucida  
-Book [C](https://ppms.eu/crick/planning/?item=167)[CAMP PC](https://ppms.eu/crick/planning/?item=436)  
+[Book CAMP PC](https://ppms.eu/crick/planning/?item=167)[CAMP PC](https://ppms.eu/crick/planning/?item=436)  
 Cost: £ 10.09/h  
+
+***
+**VM IM (Remote)**
+Windows 10 virtual machine for fastest access to NEMO, with GPU  
+__Software Installed:__  
+Imaris, CellProfiler  
+[Book VM_IM](https://ppms.eu/crick/planning/?item=925)
 
 ***
 
