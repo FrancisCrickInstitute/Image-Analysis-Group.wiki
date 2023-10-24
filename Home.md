@@ -1,6 +1,6 @@
 Welcome to the home of Crick Advanced Light Microscopy (CALM) Image Analysis.
 
-We're a small team within the CALM, composed of two full time image analysts (Dave and Todd) and one student (Vanessa).
+We're a small team within the CALM, composed of two full time image analysts (Dave Barry and Todd Fallesen) and one student (Vanessa Dao). Others in the team are also quite useful for image analysis. Camille Charoy is an expert at Imaris and HighPlex imaging data, Greg  Mashanov is an expert at single molecule analysis, Rocco D'Antuono is adept at napari and Donald Bell is our QuPath Guru. For if you're planning on curating a lot of imaging data, please contact Ken Ho for use of Omero! 
 
 **News!:**
 * There is an upcoming Imaris Course on Wednesday October 25, 2023.
