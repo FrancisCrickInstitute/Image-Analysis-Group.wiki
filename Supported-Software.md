@@ -4,7 +4,7 @@ We support a variety of image analysis software. We try to stick to open source 
 Please click on a software to get a more detailed description 
 
 **Open Source Software:**
-* [FIJI](https://github.com/FrancisCrickInstitute/CALM/wiki/FIJI)  -- General Image Analysis Tool and Viewer. This is generally the first thing we recommend trying.
+* [FIJI](https://github.com/FrancisCrickInstitute/CALM/wiki/Supported-Software#fiji)  -- General Image Analysis Tool and Viewer. This is generally the first thing we recommend trying.
 * CellProfiler -- Powerful pipeline analysis tool, great for making measurements of segmentable objects
 * Ilastik -- 2D/3D pixel based machine learning classifier. Quickly train a model to differentiate between object/texture classes on a set of images
 * StarDist -- 2D/3D object based segmentation. Particularly useful for nuclei and other roundish objects
