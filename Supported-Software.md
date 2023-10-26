@@ -15,7 +15,7 @@ Please click on a software to get a more detailed description
 * Imaris -- 3D Image Viewer, capable of 3D image analysis and pixel based classifier similar to Ilastik. Floating licenses available to Crick Employees
 * MATLAB -- Programming software suite with Image Analysis capabilities. License available for all Crick Employees. 
 
-## Supported Languages
+# Supported Languages
 * Python -- Dave, Todd, Vanessa
 * Java -- Dave
 * Matlab -- Dave, Todd
