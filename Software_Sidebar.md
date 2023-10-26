@@ -1,1 +1,0 @@
-This is the sidebar for where we put the software
