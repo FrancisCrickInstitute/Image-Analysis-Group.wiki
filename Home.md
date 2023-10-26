@@ -7,10 +7,12 @@ We're a small team within the [CALM](https://www.crick.ac.uk/research/platforms-
 * Crick BioImage Analysis Symposium (CBIAS) is scheduled for November 20-21, 2023. [You can sign up here](https://www.crick.ac.uk/whats-on/crick-bioimage-analysis-symposium-2023)
 
 
-## **Image Analysis Resources:**
+## **CALM Analysis Resources:**
 * [CALM Image Analysis Workstations](https://github.com/FrancisCrickInstitute/CALM/wiki/Workstations)
 * [Our Supported Software](https://github.com/FrancisCrickInstitute/CALM/wiki/Supported-Software)
 * [CALM Image Analysis Workstations](https://github.com/FrancisCrickInstitute/CALM/wiki/Workstations)
 * [Courses](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses)
 * [Planning a Project with CALM Image Analysis.](https://github.com/FrancisCrickInstitute/CALM/wiki/Project-Planning)
 * [Past Projects, take a look at what we've done!](https://github.com/FrancisCrickInstitute/CALM/wiki/CALM-Projects)
+
+## **Image Analysis Resources:**
