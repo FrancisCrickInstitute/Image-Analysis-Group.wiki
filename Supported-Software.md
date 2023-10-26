@@ -37,8 +37,13 @@ FIJI can locally be installed on your computer simply by downloading and unzippi
 5. In __Fiji.App__ there should be a program file ImageJ_*** that you double click to run FIJI
 
 FIJI can be run on the cluster. We recommend using FIJI on the OnDemand Desktop, and not using the FIJI app supplied by HPC. 
-
+***
 ### CellProfiler
+You can download CellProfiler [here](https://cellprofiler.org/). There is extensive documentation on the CellProfiler website about how to use it. 
+CellProfiler GUI is the best way to generate a pipeline to do your image analysis. We run frequent CellProfiler classes on how to create a pipeline. For prototyping a pipeline it is generally sufficient to use a standard computer.  For medium to large scale image sets, we have CellProfiler installed on a few [Image analysis Workstations](https://github.com/FrancisCrickInstitute/CALM/wiki/Workstations).  Our VM_IM system is able to read/write directly to NEMO storage fairly quickly, and is a good computer for medium to large scale image sets.  
+
+We currently do support CellProfiler on the HPC cluster for running pipelines headless.  This is a good idea if you have a very large image set. For help running CellProfiler on the cluster, please contact Todd.
+***
 ### Ilastik
 ### QuPath
 ### StarDist
