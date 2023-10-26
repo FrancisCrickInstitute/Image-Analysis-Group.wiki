@@ -23,7 +23,7 @@ Please click on a software to get a more detailed description
 * C - Greg Mashanov
 * Fortran - Greg Mashanov
 
-## Software
+## Software installation
 ### FIJI
 
 **[Download FIJI Here](https://fiji.sc/)**  
@@ -35,3 +35,11 @@ FIJI can locally be installed on your computer simply by downloading and unzippi
 3. Unzip FIJI
 4. Look in the folder you unzipped FIJI in, there should be a folder called __Fiji.App__
 5. In __Fiji.App__ there should be a program file ImageJ_*** that you double click to run FIJI
+
+FIJI can be run on the cluster. We recommend using FIJI on the OnDemand Desktop, and not using the FIJI app supplied by HPC. 
+
+### CellProfiler
+### Ilastik
+### QuPath
+### StarDist
+### CellPose
