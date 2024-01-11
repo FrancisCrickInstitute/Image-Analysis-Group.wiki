@@ -9,7 +9,7 @@ Please click on a software to get a more detailed description
 * Ilastik -- 2D/3D pixel based machine learning classifier. Quickly train a model to differentiate between object/texture classes on a set of images
 * StarDist -- 2D/3D object based segmentation. Particularly useful for nuclei and other roundish objects
 * CellPose -- 2D/3D object based segmentation. Particularly useful for cells and other oddly shaped objects
-* QuPath -- 2D segmentation for whole plate.
+* QuPath -- 2D segmentation for whole slide.
 
 **Commercial Software**
 * Imaris -- 3D Image Viewer, capable of 3D image analysis and pixel based classifier similar to Ilastik. Floating licenses available to Crick Employees
