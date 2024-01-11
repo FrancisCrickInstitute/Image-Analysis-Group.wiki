@@ -43,7 +43,7 @@ You can download CellProfiler [here](https://cellprofiler.org/). There is extens
 CellProfiler GUI is the best way to generate a pipeline to do your image analysis. We run frequent [CellProfiler classes](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses#cellprofiler) on how to create a pipeline. For prototyping a pipeline it is generally sufficient to use a standard computer.  For medium to large scale image sets, we have CellProfiler installed on a few [Image analysis Workstations](https://github.com/FrancisCrickInstitute/CALM/wiki/Workstations).  Our VM_IM system is able to read/write directly to NEMO storage fairly quickly, and is a good computer for medium to large scale image sets.  
 
 #### CellProfiler on HPC
-##### For installing and running CellProfiler as an individual instance in your working directory on HPC/Nemo, please read the documentation [here](https://github.com/FrancisCrickInstitute/CALM/tree/master/CellProfiler).
+#### For installing and running CellProfiler as an individual instance in your working directory on HPC/Nemo, please read the documentation [here](https://github.com/FrancisCrickInstitute/CALM/tree/master/CellProfiler).
 
 We currently do support CellProfiler on the HPC cluster for running pipelines headless.  This is a good idea if you have a very large image set. For help running CellProfiler on the cluster, please contact Todd.
 ***
