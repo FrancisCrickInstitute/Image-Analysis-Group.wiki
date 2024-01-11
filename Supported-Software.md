@@ -10,6 +10,9 @@ Please click on a software to get a more detailed description
 * StarDist -- 2D/3D object based segmentation. Particularly useful for nuclei and other roundish objects
 * CellPose -- 2D/3D object based segmentation. Particularly useful for cells and other oddly shaped objects
 * QuPath -- 2D segmentation for whole slide.
+* OMERO -- image database system
+  - [Crick's OMERO Guide](https://franciscrickinstitute.github.io/crick-omeroguide/)
+  - Contact [Ken](mailto:kenneth.ho@crick.ac.uk) to register 
 
 **Commercial Software**
 * Imaris -- 3D Image Viewer, capable of 3D image analysis and pixel based classifier similar to Ilastik. Floating licenses available to Crick Employees
