@@ -36,8 +36,10 @@ FIJI can locally be installed on your computer simply by downloading and unzippi
 4. Look in the folder you unzipped FIJI in, there should be a folder called __Fiji.App__
 5. In __Fiji.App__ there should be a program file ImageJ_*** that you double click to run FIJI
 
+#### FIJI On The Cluster
 FIJI can be run on the cluster. We recommend using FIJI on the OnDemand Desktop, and not using the FIJI app supplied by HPC. 
 To download FIJI for use on HPC, follow [these directions](https://github.com/FrancisCrickInstitute/CALM/tree/master/Fiji)
+
 ***
 ### CellProfiler
 You can download CellProfiler [here](https://cellprofiler.org/). There is extensive documentation on the CellProfiler website about how to use it. 
