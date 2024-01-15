@@ -11,7 +11,7 @@ Throughout the year, we offer many image analysis courses for Crick Staff and St
 
 ***
 # Current Course Schedule (Subject to change!)
-* February 2, 2024 - HPC/Machine Learning With Todd Fallesen and Chris Hadjigeorgiou
+* February 2, 2024 - [Image Segmentation using Machine Learning (StarDist) on OnDemand](https://wd3.myworkday.com/crick/learning/offering/ce5b2e39e92a1000a3f41d3778990000?type=7c48590b5257100009485b7a25ae0068) with Todd Fallesen and Chris Hadjigeorgiou
 * February 16, 2024 - CellProfiler with Beth Cimini
 * March 1, 2024 - Ilastik with David Barry
 * April 5, 2024 - QuPath with Donald Bell
@@ -28,10 +28,14 @@ Throughout the year, we offer many image analysis courses for Crick Staff and St
 ## Basics of Image Analysis/FIJI
 ## FIJI Scripting  
 ## CellProfiler 
-Learn to use the free, open source software CellProfiler to segment and quantify your microscopy images. Common uses are counting cells, nuclei and quantifying the signal of reporters in the segmented images, as well as measuring size distribution of segmented objects, and lots more 
+Learn to use the free, open source software CellProfiler to segment and quantify your microscopy images. Common uses are counting cells, nuclei and quantifying the signal of reporters in the segmented images, as well as measuring size distribution of segmented objects, and lots more
+
 ## QuPath 
 QuPath is a popular and easily accessible open source software for visualizing and analyzing microscopy data, in particular whole slide images. This workshop is aimed at complete beginners and will provide an understanding of the basic concepts at the heart of QuPath. 
-## Machine Learning and HPC  
+
+## Image Segmentation using Machine Learning (StarDist) on OnDemand  
+Students will use how to access Camp OnDemand services, and as a practical use of OnDemand, generate a new machine learning model for image segmentation using example data.  Students will then use the new model to segment example images. At the end of the course, students will be able to access OnDemand services and have an understanding on machine learning models, and how to do image segmentation with them.
+
 ## StarDist, CellPose, Ilastik and my Data  
 ## Omero 
 This workshop will introduce general concept of using OMERO- an image database management system. We will go through a common workflow that a scientist wishing to use OMERO might follow.
