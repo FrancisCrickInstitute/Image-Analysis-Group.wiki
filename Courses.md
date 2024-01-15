@@ -49,3 +49,6 @@ Content of the workshop:
 - Tagging and adding additional information and metadata to an image/dataset.
 - Generating a figure using built-in OMERO.figure.
 - Analysing images using a 3rd party tool, e.g. QuPath. 
+
+- [Crick's OMERO Guide](https://franciscrickinstitute.github.io/crick-omeroguide/)
+- Contact [kenneth.ho@crick.ac.uk](mailto:kenneth.ho@crick.ac.uk?subject=OEMRO_newuser_request) to register
