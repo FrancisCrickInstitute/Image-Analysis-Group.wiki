@@ -16,7 +16,7 @@ Throughout the year, we offer many image analysis courses for Crick Staff and St
 * March 1, 2024 - Ilastik with David Barry
 * April 5, 2024 - QuPath with Donald Bell
 * May 3, 2024 - CellProfiler with Todd Fallesen
-* June date TBD
+* June 14, 2024 - Introduction to Napari with Vanessa Dao
 * July/August Summer Break
 * September 6, 2024 - StarDist, CellPose, Ilastik and my Data with Todd Fallesen
 * October 4, 2024 - Imaris with Camille Charoy
