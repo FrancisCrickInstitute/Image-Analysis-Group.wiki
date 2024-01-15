@@ -18,9 +18,9 @@ Throughout the year, we offer many image analysis courses for Crick Staff and St
 * May 3, 2024 - CellProfiler with Todd Fallesen
 * June date TBD
 * July/August Summer Break
-* September 6, 2024 - Class TBD
+* September 6, 2024 - StarDist, CellPose, Ilastik and my Data with Todd Fallesen
 * October 4, 2024 - Imaris with Camille Charoy
-* November 8, 2024 - CellProfiler with Todd
+* November 8, 2024 - CellProfiler with Todd Fallesen
 * November 25-27 CBIAS Conference at the Crick
 * December 6 - Class TBD
 
