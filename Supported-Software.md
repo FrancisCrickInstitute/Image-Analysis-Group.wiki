@@ -11,8 +11,6 @@ Please click on a software to get a more detailed description
 * CellPose -- 2D/3D object based segmentation. Particularly useful for cells and other oddly shaped objects
 * QuPath -- 2D segmentation for whole slide.
 * [OMERO](https://github.com/FrancisCrickInstitute/CALM/wiki/Supported-Software#omero) -- image database system
-  - [Crick's OMERO Guide](https://franciscrickinstitute.github.io/crick-omeroguide/)
-  - Contact [kenneth.ho\@crick.ac.uk](mailto:kenneth.ho@crick.ac.uk?subject=OEMRO_newuser_request) to register 
 
 **Commercial Software**
 * Imaris -- 3D Image Viewer, capable of 3D image analysis and pixel based classifier similar to Ilastik. Floating licenses available to Crick Employees
@@ -84,4 +82,8 @@ Please follow the directions for Mac and Windows [here](https://qupath.readthedo
 ***
 ### CellPose
 
+***
+### Omero
+  - [Crick's OMERO Guide](https://franciscrickinstitute.github.io/crick-omeroguide/)
+  - Contact [kenneth.ho\@crick.ac.uk](mailto:kenneth.ho@crick.ac.uk?subject=OEMRO_newuser_request) to register 
 ***
