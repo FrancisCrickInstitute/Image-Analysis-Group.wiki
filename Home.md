@@ -2,8 +2,13 @@ Welcome to the home of Crick Advanced Light Microscopy (CALM) Image Analysis.
 
 We're a small team within the [CALM](https://www.crick.ac.uk/research/platforms-and-facilities/light-microscopy), composed of two full time image analysts (Dave Barry and Todd Fallesen) and one student (Vanessa Dao, specialising in Napari!). Others in the team are also quite useful for image analysis. Camille Charoy is an expert at Imaris and HighPlex imaging data, Greg  Mashanov is an expert at single molecule analysis, Matt Renshaw is an expert with Pycromanager, Rocco D'Antuono is adept at napari and Donald Bell is our QuPath Guru. For if you're planning on curating a lot of imaging data, please contact Ken Ho for use of Omero! 
 
-## **News!**
+# **News!**
+## Beth Cimini Visit! 
+Beth Cimini is the group leader in charge of the hugely popular CellProfiler Software! She'll be coming to visit the Crick and give a masterclass on CellProfiler on February 16th.  Check here, or on Slack for updates!
+
+### Upcoming Courses
 Todd Fallesen and Chris Hadjigeorgiou are offering an Advanced Image Analysis/HPC Course on February 2, 2024.
+
 
 
 ## **CALM Analysis Resources:**
