@@ -36,6 +36,8 @@ QuPath is a popular and easily accessible open source software for visualizing a
 ## Image Segmentation using Machine Learning (StarDist) on OnDemand  
 Students will use how to access Camp OnDemand services, and as a practical use of OnDemand, generate a new machine learning model for image segmentation using example data.  Students will then use the new model to segment example images. At the end of the course, students will be able to access OnDemand services and have an understanding on machine learning models, and how to do image segmentation with them.
 
+* Course resources can be found at the repo [here](https://github.com/FrancisCrickInstitute/CALM/tree/master/stardist)
+
 ## StarDist, CellPose, Ilastik and my Data  
 ## Omero 
 This workshop will introduce general concept of using OMERO- an image database management system. We will go through a common workflow that a scientist wishing to use OMERO might follow.
