@@ -5,7 +5,7 @@ Throughout the year, we offer many image analysis courses for Crick Staff and St
 [FIJI Scripting](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses#FIJI-Scripting)  
 [CellProfiler](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses#CellProfiler)  
 [QuPath](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses#QuPath)  
-[StarDist and HPC](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses#Image-Segmentation-using-Machine-Learning-(StarDist)-on-OnDemand)  
+[HPC and StarDist](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses#hpc-and-stardist)  
 [StarDist, CellPose, Ilastik and my Data](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses#stardist-cellpose-ilastik-and-my-data)  
 [Omero](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses#Omero)  
 
@@ -33,7 +33,7 @@ Learn to use the free, open source software CellProfiler to segment and quantify
 ## QuPath 
 QuPath is a popular and easily accessible open source software for visualizing and analyzing microscopy data, in particular whole slide images. This workshop is aimed at complete beginners and will provide an understanding of the basic concepts at the heart of QuPath. 
 
-## Image Segmentation using Machine Learning (StarDist) on OnDemand  
+## HPC and StarDist
 Students will use how to access Camp OnDemand services, and as a practical use of OnDemand, generate a new machine learning model for image segmentation using example data.  Students will then use the new model to segment example images. At the end of the course, students will be able to access OnDemand services and have an understanding on machine learning models, and how to do image segmentation with them.
 
 * Course resources can be found at the repo [here](https://github.com/FrancisCrickInstitute/CALM/tree/master/stardist)
