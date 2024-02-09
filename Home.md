@@ -24,3 +24,4 @@ Beth Cimini is the group leader in charge of the hugely popular CellProfiler Sof
 * [Past Projects, take a look at what we've done!](https://github.com/FrancisCrickInstitute/CALM/wiki/CALM-Projects)
 
 ## **Image Analysis Resources:**
+[Image Analysis Club](https://github.com/FrancisCrickInstitute/Image_Analysis_Club/blob/main/README.md) Free to join for anyone at the Crick!
