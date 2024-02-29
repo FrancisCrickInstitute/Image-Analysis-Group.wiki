@@ -7,7 +7,6 @@ We're a small team within the [CALM](https://www.crick.ac.uk/research/platforms-
 Beth Cimini is the group leader in charge of the hugely popular CellProfiler Software! She'll be coming to visit the Crick and give a masterclass on CellProfiler on February 16th.  Check here, or on Slack for updates!
 
 ### Upcoming Courses
-* February 16, 2024 - CellProfiler with Beth Cimini
 * March 1, 2024 - Ilastik with David Barry
 * April 5, 2024 - QuPath with Donald Bell
 * May 3, 2024 - Introduction to Napari with Vanessa Dao
