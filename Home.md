@@ -12,7 +12,8 @@ Beth Cimini is the group leader in charge of the hugely popular CellProfiler Sof
 * May 3, 2024 - Introduction to Napari with Vanessa Dao
 * June 14, 2024 - CellProfiler with Todd Fallesen
 
-
+### Image Analysis Club Meetings
+* March 8, 2:30pm in meeting room 8. Chat about Tracking!
 
 ## **CALM Analysis Resources:**
 * [CALM Image Analysis Workstations](https://github.com/FrancisCrickInstitute/CALM/wiki/Workstations)
