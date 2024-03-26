@@ -5,7 +5,6 @@ We're a small team within the [CALM](https://www.crick.ac.uk/research/platforms-
 # **News!**
 
 ### Upcoming Courses
-* March 1, 2024 - Ilastik with David Barry
 * April 5, 2024 - QuPath with Donald Bell
 * May 3, 2024 - Introduction to Napari with Vanessa Dao
 * June 14, 2024 - CellProfiler with Todd Fallesen
