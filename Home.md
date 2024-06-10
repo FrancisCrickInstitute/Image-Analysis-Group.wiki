@@ -5,13 +5,10 @@ We're a small team within the [CALM](https://www.crick.ac.uk/research/platforms-
 # **News!**
 
 ### Upcoming Courses
-* April 5, 2024 - Omero with Ken Ho
-* April 12, 2024 - QuPath With Donald Bell
-* May 3, 2024 - Introduction to Napari with Vanessa Dao
 * June 14, 2024 - CellProfiler with Todd Fallesen
 
 ### Image Analysis Club Meetings
-* April 12, 1:30pm in meeting room 8. Chat about Co-localization!
+* June 21, Special Guest lecture about Image Analysis of Astronomy, Classification of Galaxies. [Ashley Spindler](https://researchprofiles.herts.ac.uk/en/persons/ashley-spindler)
 
 ## **CALM Analysis Resources:**
 * [CALM Image Analysis Workstations](https://github.com/FrancisCrickInstitute/CALM/wiki/Workstations)
