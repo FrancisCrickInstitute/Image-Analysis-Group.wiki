@@ -65,15 +65,9 @@ You can download QuPath [here](https://qupath.github.io/).
 You will need to download and unzip the file on your computer.
 Please follow the directions for Mac and Windows [here](https://qupath.readthedocs.io/en/stable/docs/intro/installation.html#installation)
 
-#### Installing QuPath in your working directory 
-* Download QuPath for Linux and put it in your working directory on nemo. It will have a file extension of .tar.xz
+#### Installing QuPath on nemo 
 * Open up an OnDemand GPU Desktop. For instructions on how to do this, see [this documentation](https://wiki.thecrick.org/display/HPC/Analysis+%7C+Simulation+%7C+Processing).
-* Open up a terminal in OnDemand (right click anywhere on the screen and open up xterm)
-* Navigate to the folder on Nemo in which you put the QuPath installation file (this is __/path/to/QuPath__)
-* use the command __tar -xf QuPath-******.tar.xz__ Where the ***** represents the version of QuPath
-* use the command __chomd u+x /path/to/QuPath/bin/QuPath__ to change the permissions of the launcher
-* Navigate to the folder /path/to/QuPath/bin/ and type in __./QuPath__ to run QuPath
-
+* Follow the instructions [here](https://github.com/FrancisCrickInstitute/CALM/tree/master/QuPath).
 
 
 ***
