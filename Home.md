@@ -5,10 +5,9 @@ We're a small team within the [CALM](https://www.crick.ac.uk/research/platforms-
 # **News!**
 
 ### Upcoming Courses
-* June 14, 2024 - CellProfiler with Todd Fallesen
+* October 4th and 18th, 2024: Imaris Training
 
 ### Image Analysis Club Meetings
-* June 21, Special Guest lecture about Image Analysis of Astronomy, Classification of Galaxies. [Ashley Spindler](https://researchprofiles.herts.ac.uk/en/persons/ashley-spindler)
 
 ## **CALM Analysis Resources:**
 * [CALM Image Analysis Workstations](https://github.com/FrancisCrickInstitute/CALM/wiki/Workstations)
