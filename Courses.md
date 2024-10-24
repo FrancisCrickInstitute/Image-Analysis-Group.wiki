@@ -10,20 +10,16 @@ Throughout the year, we offer many image analysis courses for Crick Staff and St
 [Omero](https://github.com/FrancisCrickInstitute/CALM/wiki/Courses#Omero)  
 
 ***
-# Current Course Schedule (Subject to change!)
-* February 2, 2024 - [Image Segmentation using Machine Learning (StarDist) on OnDemand](https://wd3.myworkday.com/crick/learning/offering/ce5b2e39e92a1000a3f41d3778990000?type=7c48590b5257100009485b7a25ae0068) with Todd Fallesen and Chris Hadjigeorgiou
-* February 16, 2024 - CellProfiler with Beth Cimini
-* March 1, 2024 - Ilastik with David Barry
-* April 5, 2024 - QuPath with Donald Bell
-* May 3, 2024 - Introduction to Napari with Vanessa Dao
-* June 14, 2024 - CellProfiler with Todd Fallesen
-* July/August Summer Break
-* September 6, 2024 - StarDist, CellPose, Ilastik and my Data with Todd Fallesen
-* October 4, 2024 - Imaris with Camille Charoy
-* November 8, 2024 - CellProfiler with Todd Fallesen
-* November 25-27 CBIAS Conference at the Crick
-* December 6 - Class TBD
-
+### Upcoming Courses
+* November 8 2024:  QuPath with Donald Bell
+* November 12 2024: CellProfiler with Todd Fallesen
+* December 6 2024: Fiji with Sonia Spitzer, Sara Salgueiro Torres, and Lotanna Amazu
+* January 10 2025: Omero and Omero Fig with Ken Ho and Kurt Anderson
+* February 7 2025: TBC
+* March 7 2025: TBC (Hopefully Imaris!)
+* April 4 2025: HPC/StarDist with Todd Fallesen
+* May 2 2025: Napari with Rocco D'Antuono
+* June 6 2025: TBC
 ***
 ## Basics of Image Analysis/FIJI
 ## FIJI Scripting  
