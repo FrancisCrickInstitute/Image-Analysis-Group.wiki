@@ -6,8 +6,8 @@ We're a small team within the [CALM](https://www.crick.ac.uk/research/platforms-
 We just hired a new Image Analyst, Sara Salgueiro Torres! She comes to us from UCL and will be handling a lot of your Fiji and Image Analysis problems!
 
 ### Upcoming Courses
-* November 8 2024:  QuPath with Donald Bell
-* November 12 2024: CellProfiler with Todd Fallesen
+* November 8 2024:  CellProfiler with Todd Fallesen
+* November 12 2024: QuPath with Donald Bell
 * December 6 2024: Fiji with Sonia Spitzer, Sara Salgueiro Torres, and Lotanna Amazu
 * January 10 2025: Omero and Omero Fig with Ken Ho and Kurt Anderson
 * February 7 2025: TBC
