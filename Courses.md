@@ -23,7 +23,7 @@ Throughout the year, we offer many image analysis courses for Crick Staff and St
 ***
 ## Basics of Image Analysis/FIJI
 ## FIJI Scripting  
-## CellProfiler 
+## [CellProfiler](https://github.com/FrancisCrickInstitute/CALM/tree/master/CellProfiler/CellProfilerCourse)
 Learn to use the free, open source software CellProfiler to segment and quantify your microscopy images. Common uses are counting cells, nuclei and quantifying the signal of reporters in the segmented images, as well as measuring size distribution of segmented objects, and lots more
 
 ## QuPath 
