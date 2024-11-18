@@ -18,7 +18,7 @@ We just hired a new Image Analyst, Sara Salgueiro Torres! She comes to us from U
 
 ### Image Analysis Club Meetings
 Our monthly image analysis club meetings are back! They are from 1:30-3pm in Meeting Room 7. No need to sign up, just show up!
-* November 15 2024: 3D Visualization: Sara Salguiero Torres and Jakob (?)
+* November 15 2024: 3D Visualization: Sara Salgueiro Torres and Jakob Reichmann
 * December 13 2024: Parallelization and Dask: Cameron Shand and Nathan Day
 * January 17 2025: Segmentation: Martin Jones and Millie Thackray
 * February 14 2025: Registration: Dan Gunton and Matous
