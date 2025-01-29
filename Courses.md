@@ -15,8 +15,8 @@ Throughout the year, we offer many image analysis courses for Crick Staff and St
 * November 12 2024: CellProfiler with Todd Fallesen
 * December 6 2024: Fiji with Sonia Spitzer, Sara Salgueiro Torres, and Lotanna Amazu
 * January 10 2025: Omero and Omero Fig with Ken Ho and Kurt Anderson
-* February 7 2025: TBC
-* March 7 2025: TBC (Hopefully Imaris!)
+* February 7 2025: cancelled
+* March 7 2025: CellPose with Todd Fallesen
 * April 4 2025: HPC/StarDist with Todd Fallesen
 * May 2 2025: Napari with Rocco D'Antuono
 * June 6 2025: TBC
