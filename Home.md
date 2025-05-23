@@ -14,7 +14,7 @@ We just hired a new Image Analyst, Sara Salgueiro Torres! She comes to us from U
 * March 7 2025: CellProfiler with Todd Fallesen (Will be internal and External)
 * April 4 2025: HPC/StarDist with Todd Fallesen
 * May 2 2025: Napari with Rocco D'Antuono
-* June 6 2025: TBC
+* May 30: CellProfiler with Camille Charoy
 
 ### Image Analysis Club Meetings
 Our monthly image analysis club meetings are back! They are from 1:30-3pm in Meeting Room 7. No need to sign up, just show up!
@@ -24,8 +24,8 @@ Our monthly image analysis club meetings are back! They are from 1:30-3pm in Mee
 * February 14 2025: Segmentation: Martin Jones and Millie Thackray
 * March 14 2025: Classification: Georgia Whitton and ??? 
 * April 11 2025: Tracking: Nathan and  ??
-* May 9 2025: Pipelines: Georgia Whitton and Cameron Shand
-* June 13 2025: External speaker! Let's find someone we're interested in!
+* May 9 2025: Cancelled
+* June 13 2025: Pipelines: Chris Cheshire and Cameron Shand
 
 
 ## **CALM Analysis Resources:**
